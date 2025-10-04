@@ -1,0 +1,86 @@
+## Archivo de ejemplos de peticiones HTTP para probar todos los endpoints
+## Usa REST Client o humao.rest-client para ejecutar estas peticiones
+
+### 1. Obtener todos los registros de la tabla products
+GET http://localhost:5050/products
+
+###
+
+### 2. Filtrar productos por precio menor a 50
+GET http://localhost:5050/products/price-filter?price=50
+
+###
+
+### 3. Seleccionar campos específicos de users (username y email)
+GET http://localhost:5050/users/specific-fields
+
+###
+
+### 4. Obtener órdenes ordenadas por created_at descendente
+GET http://localhost:5050/orders/ordered
+
+###
+
+### 6. Filtrar productos por múltiples condiciones (precio > 30 y categoría Electronics)
+GET http://localhost:5050/products/multiple-conditions?minPrice=30&category=Electronics
+
+###
+
+### 7. Buscar posts por texto parcial (LIKE) - buscar posts que contengan "tutorial"
+GET http://localhost:5050/posts/search?search=tutorial
+
+###
+
+### 8. Paginación con limit y offset - obtener los primeros 10 productos
+GET http://localhost:5050/products/paginated?limit=10&offset=0
+
+###
+
+### 8. Paginación - segunda página (productos 11-20)
+GET http://localhost:5050/products/paginated?limit=10&offset=10
+
+###
+
+### 9. Traer productos por user_id
+GET http://localhost:5050/products/user/1
+
+###
+
+### Endpoints adicionales para obtener todos los registros
+
+### Obtener todos los usuarios
+GET http://localhost:5050/users
+
+###
+
+### Obtener todos los posts
+GET http://localhost:5050/posts
+
+###
+
+### Obtener todas las órdenes
+GET http://localhost:5050/orders
+
+###
+
+### Crear un nuevo usuario (para testing)
+POST http://localhost:5050/users
+Content-Type: application/json
+
+{
+    "name": "Test User"
+}
+
+###
+
+### Crear un nuevo usuario con campos específicos (username y email)
+POST http://localhost:5050/users
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "email": "test@example.com"
+}
+
+###
+

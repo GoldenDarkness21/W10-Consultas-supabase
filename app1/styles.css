@@ -1,0 +1,260 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+#app {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.header h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #666;
+}
+
+#sql-queries-container {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+.results-section {
+  margin-bottom: 30px;
+}
+
+.results-section h3 {
+  margin-bottom: 15px;
+}
+
+.results-display {
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 15px;
+  min-height: 150px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.placeholder {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 50px;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ccc;
+  border-top: 2px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.queries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.query-card {
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.query-card h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.query-card p {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.query-btn {
+  background: #333;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+.query-btn:hover {
+  background: #555;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+
+.result-header {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.result-header h4 {
+  margin-bottom: 10px;
+}
+
+.result-header p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.no-results {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 20px;
+}
+
+.results-table {
+  overflow-x: auto;
+}
+
+.results-table table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+}
+
+.results-table th,
+.results-table td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+.results-table th {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+.results-table tr:hover {
+  background: #f9f9f9;
+}
+
+.single-result {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.single-result pre {
+  background: #f9f9f9;
+  padding: 15px;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.error {
+  background: #ffe6e6;
+  border: 1px solid #ffcccc;
+  padding: 15px;
+}
+
+.error h4 {
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 768px) {
+  #app {
+    padding: 10px;
+  }
+  
+  .queries-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#screen1 {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+#screen1 h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#screen1 p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+#screen1 .button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#screen1 button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+#screen1 button:hover {
+  background: #f0f0f0;
+}
